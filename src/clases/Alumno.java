@@ -1,3 +1,4 @@
+package clases;
 public class Alumno {
     private String nombre;
     private int edad;
